@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm dengking-ai 👋
+# Hi, I'm dengking-lab 👋
 
 **Building the zero-dependency, globally accessible Agent Reliability Stack.**
 
