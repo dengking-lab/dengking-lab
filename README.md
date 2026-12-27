@@ -14,9 +14,9 @@
 
 | Flagship | Why Developers Use It | Live Demo (No Login) | Quick Link |
 | --- | --- | --- | :---: |
-| **[`oss-radar`](https://github.com/dengking-lab/oss-radar)** | Filters star-farmed spam (e.g. `1,300–2,200★ / 1–5 forks`) from GitHub Trending, clusters weekly tech shifts, and mines real open issues | [EN](https://dengking-lab.github.io/oss-radar/) · [中文](https://dengking-lab.github.io/oss-radar/?lang=zh) | [`v0.1.0`](https://github.com/dengking-lab/oss-radar/releases/tag/v0.1.0) |
-| **[`compose-sec-lint`](https://github.com/dengking-lab/compose-sec-lint)** | Audits `Dockerfile` & `docker-compose.yml` for root execution, `0.0.0.0` exposure, `docker.sock`, and hardcoded secrets — **no PyYAML**, SARIF 2.1.0 | [EN](https://dengking-lab.github.io/compose-sec-lint/) · [中文](https://dengking-lab.github.io/compose-sec-lint/?lang=zh) | [Glama](https://glama.ai/mcp/servers/dengking-lab/compose-sec-lint) · [`v0.1.0`](https://github.com/dengking-lab/compose-sec-lint/releases/tag/v0.1.0) |
-| **[`oss-license-gate`](https://github.com/dengking-lab/oss-license-gate)** | Scans `LICENSE`, manifests & CycloneDX/SPDX SBOMs for copyleft (`AGPL`/`GPL`), missing licenses, and non-OSI **AI-vendor exclusions** (e.g. `MITNC-1.0`) | [EN](https://dengking-lab.github.io/oss-license-gate/) · [中文](https://dengking-lab.github.io/oss-license-gate/?lang=zh) | [`v0.1.0`](https://github.com/dengking-lab/oss-license-gate/releases/tag/v0.1.0) |
+| **[`oss-radar`](https://github.com/dengking-lab/oss-radar)** | Filters star-farmed spam (e.g. `1,300–2,200★ / 1–5 forks`) from GitHub Trending, clusters weekly tech shifts, and mines real open issues | [EN](https://dengking-lab.github.io/oss-radar/) · [中文](https://dengking-lab.github.io/oss-radar/?lang=zh) | [`v0.1.1`](https://github.com/dengking-lab/oss-radar/releases/tag/v0.1.1) |
+| **[`compose-sec-lint`](https://github.com/dengking-lab/compose-sec-lint)** | Audits `Dockerfile` & `docker-compose.yml` for root execution, `0.0.0.0` exposure, `docker.sock`, and hardcoded secrets — **no PyYAML**, SARIF 2.1.0 | [EN](https://dengking-lab.github.io/compose-sec-lint/) · [中文](https://dengking-lab.github.io/compose-sec-lint/?lang=zh) | [Glama](https://glama.ai/mcp/servers/dengking-lab/compose-sec-lint) · [`v0.1.2`](https://github.com/dengking-lab/compose-sec-lint/releases/tag/v0.1.2) |
+| **[`oss-license-gate`](https://github.com/dengking-lab/oss-license-gate)** | Scans `LICENSE`, manifests & CycloneDX/SPDX SBOMs for copyleft (`AGPL`/`GPL`), missing licenses, and non-OSI **AI-vendor exclusions** (e.g. `MITNC-1.0`) | [EN](https://dengking-lab.github.io/oss-license-gate/) · [中文](https://dengking-lab.github.io/oss-license-gate/?lang=zh) | [`v0.1.1`](https://github.com/dengking-lab/oss-license-gate/releases/tag/v0.1.1) |
 
 ```bash
 # 1. Scan real GitHub trends without star-farming noise
@@ -34,12 +34,12 @@ python3 -m oss_license_gate scan . --policy commercial --format sarif
 
 ---
 
-## Full Agent Reliability Stack (11 Tools)
+## Full Stack — Agent Reliability & 3D Pipeline (12 Tools)
 
 <details open>
 <summary><b>Browse all tools by lifecycle stage</b></summary>
 
-| Stage | Tool | One-Line Summary | Browser Demo |
+| Stage | Tool | One-Line Summary | Live Demo |
 | --- | --- | --- | --- |
 | **Discover** | [`oss-radar`](https://github.com/dengking-lab/oss-radar) | Anti-spam GitHub Trending scanner & open-issue opportunity miner | [Open](https://dengking-lab.github.io/oss-radar/) |
 | **Discover** | [`skill-index`](https://github.com/dengking-lab/skill-index) | Local catalog, search, SHA-256 duplicate finder & stack recommender for `SKILL.md` / `AGENTS.md` | [Open](https://dengking-lab.github.io/skill-index/) |
@@ -51,6 +51,7 @@ python3 -m oss_license_gate scan . --policy commercial --format sarif
 | **Runtime** | [`mcp-sandbox-policy`](https://github.com/dengking-lab/mcp-sandbox-policy) | Declarative least-privilege `allow / ask / deny` policy engine & JSONL audit logger for agents | [Open](https://dengking-lab.github.io/mcp-sandbox-policy/) |
 | **Runtime** | [`agent-trace-lint`](https://github.com/dengking-lab/agent-trace-lint) | Post-execution JSONL trace auditor: secret leaks, indirect injections, retry loops & truncated JSON | [Open](https://dengking-lab.github.io/agent-trace-lint/) |
 | **Eval** | [`prompt-bench-diff`](https://github.com/dengking-lab/prompt-bench-diff) | Offline LLM assertion runner, baseline-vs-candidate regression diff & token-budget cost diff | [Open](https://dengking-lab.github.io/prompt-bench-diff/) |
+| **3D Pipeline** | [`archrefine-blender-bridge`](https://github.com/dengking-lab/archrefine-blender-bridge) | Open-source GPL-3.0 stdio MCP server & localhost TCP bridge connecting Blender 4.2+/5.x to AI agents (`v1.1.0`) | [Showcase](https://archrefine.com/?ref=github) |
 | **3D Pipeline** | [`glb-lint`](https://github.com/dengking-lab/glb-lint) | Binary GLB 2.0 inspector, duplicate-material deduplicator & atomic writer without Blender | [Open](https://dengking-lab.github.io/glb-lint/) |
 
 </details>
